@@ -1,0 +1,1 @@
+Create a free Formspree form and replace FORM_ID in pages/contact.js. I can help replace it if you share the ID.
